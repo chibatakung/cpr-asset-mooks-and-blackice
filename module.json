@@ -1,10 +1,10 @@
 {
   "id": "cpr-asset-mooks-and-blackice",
   "title": "CPR Asset  Mooks And BlackICE",
-  "version": "12.1.1",
+  "version": "13.1.1",
   "compatibility": {
     "minimum": "11",
-    "verified": "12"
+    "verified": "13"
   },
   "packs": [
     {
