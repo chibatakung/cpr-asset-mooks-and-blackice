@@ -1,8 +1,0 @@
-2026/12/18-20:56:58.560 4e14 Recovering log #185
-2026/12/18-20:56:58.565 4e14 Delete type=0 #185
-2026/12/18-20:56:58.565 4e14 Delete type=3 #183
-2026/12/18-20:57:39.668 7c70 Level-0 table #190: started
-2026/12/18-20:57:39.669 7c70 Level-0 table #190: 0 bytes OK
-2026/12/18-20:57:39.671 7c70 Delete type=0 #188
-2026/12/18-20:57:39.675 7c70 Manual compaction at level-0 from '!actors!0Hz7hwCIHYpzTVaV' @ 72057594037927935 : 1 .. '!folders!zOVARFHPQDqORcpB' @ 0 : 0; will stop at (end)
-2026/12/18-20:57:39.675 7c70 Manual compaction at level-1 from '!actors!0Hz7hwCIHYpzTVaV' @ 72057594037927935 : 1 .. '!folders!zOVARFHPQDqORcpB' @ 0 : 0; will stop at (end)
