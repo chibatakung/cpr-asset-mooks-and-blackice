@@ -9,4 +9,3 @@ install : https://raw.githubusercontent.com/chibatakung/cpr-asset-mooks-and-blac
 
 
 
-credit : SpaceCatP
