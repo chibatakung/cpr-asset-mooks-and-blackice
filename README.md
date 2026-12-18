@@ -6,3 +6,7 @@ cpr-asset-mooks-and-blackice
 
 
 install : https://raw.githubusercontent.com/chibatakung/cpr-asset-mooks-and-blackice/main/module.json
+
+
+
+credit : SpaceCatP
