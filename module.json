@@ -75,7 +75,7 @@
     }
   ],
   "description": "Collection of items in cyberpunk red core rulebook : Mocks, Backup Lawman, Black Ice program",
-  "manifest": "https://github.com/chibatakung/cpr-asset-mooks-and-blackice/releases/download/12.1.1/module.json",
-  "download": "https://github.com/chibatakung/cpr-asset-mooks-and-blackice/releases/download/12.1.1/cpr-asset-mooks-and-blackice.zip",
+  "manifest": "https://raw.githubusercontent.com/chibatakung/cpr-asset-mooks-and-blackice/main//module.json",
+  "download": "https://github.com/chibatakung/cpr-asset-mooks-and-blackice/archive/refs/heads/main.zip",
   "url": "https://github.com/chibatakung/cpr-asset-mooks-and-blackice"
 }
