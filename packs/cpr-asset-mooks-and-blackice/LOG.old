@@ -1,0 +1,8 @@
+2026/12/18-20:56:58.541 4e14 Recovering log #163
+2026/12/18-20:56:58.546 4e14 Delete type=0 #163
+2026/12/18-20:56:58.546 4e14 Delete type=3 #161
+2026/12/18-20:57:39.906 7c70 Level-0 table #169: started
+2026/12/18-20:57:39.906 7c70 Level-0 table #169: 0 bytes OK
+2026/12/18-20:57:39.910 7c70 Delete type=0 #167
+2026/12/18-20:57:39.910 7c70 Manual compaction at level-0 from '!adventures!eJ0V4rHauUicEESb' @ 72057594037927935 : 1 .. '!adventures!eJ0V4rHauUicEESb' @ 0 : 0; will stop at (end)
+2026/12/18-20:57:39.910 7c70 Manual compaction at level-1 from '!adventures!eJ0V4rHauUicEESb' @ 72057594037927935 : 1 .. '!adventures!eJ0V4rHauUicEESb' @ 0 : 0; will stop at (end)
