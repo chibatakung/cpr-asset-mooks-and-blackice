@@ -1,7 +1,0 @@
-2026/12/18-20:56:58.551 77a8 Recovering log #180
-2026/12/18-20:56:58.557 77a8 Delete type=0 #180
-2026/12/18-20:56:58.557 77a8 Delete type=3 #178
-2026/12/18-20:57:39.671 7c70 Level-0 table #185: started
-2026/12/18-20:57:39.671 7c70 Level-0 table #185: 0 bytes OK
-2026/12/18-20:57:39.673 7c70 Delete type=0 #183
-2026/12/18-20:57:39.675 7c70 Manual compaction at level-0 from '!folders!2bstK0ZSxaByHtlA' @ 72057594037927935 : 1 .. '!items!z99k0u2j2EnuL57C' @ 0 : 0; will stop at (end)
