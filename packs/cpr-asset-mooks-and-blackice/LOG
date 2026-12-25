@@ -1,8 +1,23 @@
-2026/12/25-22:08:00.933 185c Recovering log #168
-2026/12/25-22:08:00.938 185c Delete type=0 #5
-2026/12/25-22:08:00.938 185c Delete type=0 #168
-2026/12/25-22:08:00.938 185c Delete type=3 #4
-2026/12/25-22:08:00.938 185c Delete type=3 #166
-2026/12/25-22:09:05.158 4d38 Level-0 table #173: started
-2026/12/25-22:09:05.195 4d38 Level-0 table #173: 801513 bytes OK
-2026/12/25-22:09:05.198 4d38 Delete type=0 #171
+2026/12/25-23:24:01.493 8c54 Recovering log #195
+2026/12/25-23:24:01.505 8c54 Level-0 table #197: started
+2026/12/25-23:24:01.540 8c54 Level-0 table #197: 825048 bytes OK
+2026/12/25-23:24:01.546 8c54 Delete type=0 #195
+2026/12/25-23:24:01.547 8c54 Delete type=3 #194
+2026/12/25-23:26:06.043 69d0 Level-0 table #200: started
+2026/12/25-23:26:06.043 69d0 Level-0 table #200: 0 bytes OK
+2026/12/25-23:26:06.048 69d0 Delete type=0 #198
+2026/12/25-23:26:06.048 69d0 Manual compaction at level-0 from '!adventures!eJ0V4rHauUicEESb' @ 72057594037927935 : 1 .. '!adventures!eJ0V4rHauUicEESb' @ 0 : 0; will stop at '!adventures!eJ0V4rHauUicEESb' @ 12 : 1
+2026/12/25-23:26:06.048 69d0 Compacting 1@0 + 0@1 files
+2026/12/25-23:26:06.088 69d0 Generated table #201@0: 1 keys, 824322 bytes
+2026/12/25-23:26:06.089 69d0 Compacted 1@0 + 0@1 files => 824322 bytes
+2026/12/25-23:26:06.091 69d0 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/25-23:26:06.091 69d0 Delete type=2 #197
+2026/12/25-23:26:06.091 69d0 Manual compaction at level-0 from '!adventures!eJ0V4rHauUicEESb' @ 12 : 1 .. '!adventures!eJ0V4rHauUicEESb' @ 0 : 0; will stop at (end)
+2026/12/25-23:26:06.091 69d0 Manual compaction at level-1 from '!adventures!eJ0V4rHauUicEESb' @ 72057594037927935 : 1 .. '!adventures!eJ0V4rHauUicEESb' @ 0 : 0; will stop at '!adventures!eJ0V4rHauUicEESb' @ 13 : 1
+2026/12/25-23:26:06.091 69d0 Compacting 1@1 + 1@2 files
+2026/12/25-23:26:06.131 69d0 Generated table #202@1: 1 keys, 824322 bytes
+2026/12/25-23:26:06.131 69d0 Compacted 1@1 + 1@2 files => 824322 bytes
+2026/12/25-23:26:06.132 69d0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/25-23:26:06.133 69d0 Delete type=2 #193
+2026/12/25-23:26:06.133 69d0 Delete type=2 #201
+2026/12/25-23:26:06.133 69d0 Manual compaction at level-1 from '!adventures!eJ0V4rHauUicEESb' @ 13 : 1 .. '!adventures!eJ0V4rHauUicEESb' @ 0 : 0; will stop at (end)
